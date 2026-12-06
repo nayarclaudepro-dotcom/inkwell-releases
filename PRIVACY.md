@@ -10,12 +10,11 @@ Inkwell is a note-taking app for Windows. This page explains what data it uses a
 - Inkwell has no servers. The developer never receives your notes or any other personal data.
 
 ## Google Calendar (optional)
-If you choose **Sign in with Google** for reminders, Inkwell asks Google for two permissions:
+If you choose **Sign in with Google** for reminders, Inkwell asks Google for one permission:
 
 | Permission | What Inkwell does with it |
 |---|---|
-| Create secondary calendars and manage the events on them (`calendar.app.created`) | Creates one calendar named "Inkwell" in your Google account and adds, moves or deletes Inkwell's own reminder events on it (for example your daily recall reminder). Inkwell **cannot see or change your other calendars or events.** |
-| See your email address (`userinfo.email`) | Shows which Google account is connected. |
+| Create secondary calendars and manage the events on them (`calendar.app.created`) | Creates one calendar named "Inkwell" in your Google account and adds, moves or deletes Inkwell's own reminder events on it (for example your daily recall reminder). Inkwell **cannot see or change your other calendars or events**, and it does not ask for your email address or profile. |
 
 - Your Google sign-in is stored only on your computer, encrypted with Windows' data protection. It is never sent to the developer or anyone else.
 - The only data Inkwell sends to Google is the reminder itself: its title, time and a short description.
