@@ -17,7 +17,9 @@ If you choose **Sign in with Google** for reminders, Inkwell asks Google for one
 | Create secondary calendars and manage the events on them (`calendar.app.created`) | Creates one calendar named "Inkwell" in your Google account and adds, moves or deletes Inkwell's own reminder events on it (for example your daily recall reminder). Inkwell **cannot see or change your other calendars or events**, and it does not ask for your email address or profile. |
 
 - Your Google sign-in is stored only on your computer, encrypted with Windows' data protection. It is never sent to the developer or anyone else.
-- The only data Inkwell sends to Google is the reminder itself: its title, time and a short description.
+- The only data Inkwell sends to Google is the reminders themselves: their title, time and a short description. If you turn on **Put your planner on your phone**, this also includes your planner sessions (title, time, repeat days and their things to do), added to the Inkwell calendar only.
+
+**Showing a calendar in the planner:** if you paste a calendar's private iCal link (for example Google Calendar's *Secret address in iCal format*), Inkwell keeps the link only on your computer and downloads that calendar from it to show its events in your planner. No Google sign-in or permission is used for this, and the events are not sent anywhere. Remove the link in Inkwell, or reset the secret address in Google Calendar, to stop it.
 - Inkwell's use of information received from Google APIs follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Google data is not sold, not used for advertising, and not transferred to anyone.
 
 **To disconnect:** press **Disconnect** in Inkwell. This removes the Inkwell calendar and cancels Inkwell's access. You can also cancel access at any time at [myaccount.google.com/permissions](https://myaccount.google.com/permissions).
